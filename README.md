@@ -20,9 +20,18 @@ In this repo i will upload my leetcode problems solution so i can track my progr
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0217-contains-duplicate](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0217-contains-duplicate/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0009-palindrome-number/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 <!---LeetCode Topics End-->
