@@ -46,6 +46,7 @@ In this repo i will upload my leetcode problems solution so i can track my progr
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+| [0207-course-schedule](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0207-course-schedule/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -54,4 +55,20 @@ In this repo i will upload my leetcode problems solution so i can track my progr
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0207-course-schedule/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0207-course-schedule/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0207-course-schedule/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0207-course-schedule/) | Medium |
 <!---LeetCode Topics End-->
