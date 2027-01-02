@@ -6,12 +6,14 @@ In this repo i will upload my leetcode problems solution so i can track my progr
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0217-contains-duplicate/) | Easy |
 | [0322-coin-change](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0322-coin-change/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Abdulrehman-droid/LeetCode_Journey/tree/main/0088-merge-sorted-array/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
